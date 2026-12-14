@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="live feed">
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="2" fill="#000" opacity=".35"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="1" result="n">
+      <animate attributeName="seed" values="1;7;3;9;5;2;8" dur=".7s" repeatCount="indefinite" calcMode="discrete"/>
+    </feTurbulence>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 .1  0 0 0 0 .1  0 0 0 .9 0"/>
+  </filter><clipPath id="c0"><rect x="28" y="60" height="26" width="0"><animate attributeName="width" values="0;0;590;590;0" keyTimes="0;0.029;0.114;.97;1" dur="14.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="28" y="88" height="26" width="0"><animate attributeName="width" values="0;0;244;244;0" keyTimes="0;0.143;0.229;.97;1" dur="14.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="28" y="116" height="26" width="0"><animate attributeName="width" values="0;0;599;599;0" keyTimes="0;0.257;0.343;.97;1" dur="14.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c3"><rect x="28" y="144" height="26" width="0"><animate attributeName="width" values="0;0;302;302;0" keyTimes="0;0.371;0.457;.97;1" dur="14.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c4"><rect x="28" y="172" height="26" width="0"><animate attributeName="width" values="0;0;638;638;0" keyTimes="0;0.486;0.571;.97;1" dur="14.0s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect x="1" y="1" width="898" height="228" rx="6" fill="#0b0000" stroke="#8b0000" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="34" rx="6" fill="#150000"/>
+<line x1="1" y1="35" x2="899" y2="35" stroke="#8b0000"/>
+<circle cx="22" cy="18" r="6" fill="#ff2a1f" filter="url(#glow)"><animate attributeName="opacity" values="1;.15;1" dur="1s" repeatCount="indefinite"/></circle>
+<text x="36" y="23" font-family="'Share Tech Mono','Consolas','Courier New',monospace" font-size="14" fill="#e10600" letter-spacing="2">REC  //  CAM-666  //  LIVE FEED</text>
+<text x="880" y="23" font-family="'Share Tech Mono','Consolas','Courier New',monospace" font-size="14" fill="#8b0000" text-anchor="end" letter-spacing="2">03:33:<tspan>00<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan> AM</text>
+<g opacity="0.09" fill="none" stroke="#e10600" stroke-width="2"><circle cx="800" cy="135" r="80"/><circle cx="800" cy="135" r="68.8"/><polyline points="800.0,199.0 762.4,83.2 860.9,154.8 739.1,154.8 837.6,83.2 800.0,199.0"/><animateTransform attributeName="transform" type="rotate" from="0 800 135" to="360 800 135" dur="90s" repeatCount="indefinite"/></g>
+<g font-family="'Share Tech Mono','Consolas','Courier New',monospace" font-size="16" filter="url(#glow)">
+<text x="30" y="78" fill="#e10600" clip-path="url(#c0)">&gt; CONNECTING TO CAM-666 . . . . . . . . . . . SIGNAL ACQUIRED</text>
+<text x="30" y="106" fill="#d8d8d8" clip-path="url(#c1)">&gt; SUBJECT ........ gNo666</text>
+<text x="30" y="134" fill="#d8d8d8" clip-path="url(#c2)">&gt; ROLE ........... game developer // programmer // 3D designer</text>
+<text x="30" y="162" fill="#4a0000" clip-path="url(#c3)">&gt; LOCATION ....... ████████████</text>
+<text x="30" y="190" fill="#ff2a1f" clip-path="url(#c4)">&gt; STATUS ......... awake at 03:33 AM. still awake. still watching.</text>
+</g>
+<rect x="30" y="202" width="11" height="4" fill="#ff2a1f"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<rect x="2" y="36" width="896" height="192" filter="url(#noise)" opacity=".05"/>
+<rect x="2" y="36" width="896" height="192" fill="url(#scan)" opacity=".6"/>
+</svg>
