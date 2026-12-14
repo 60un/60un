@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="gNo666">
+  <img src="assets/banner.gif" width="100%" alt="gNo666">
 </p>
 
 <p align="center">
